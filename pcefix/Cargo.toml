@@ -1,0 +1,14 @@
+[package]
+name = "pcefix"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A tool for fixing broken PC Engine ROM dumps"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
